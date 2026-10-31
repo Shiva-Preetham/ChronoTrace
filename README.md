@@ -38,6 +38,8 @@ ever shown as a verdict or a confidence percentage.
 
 ### Architecture
 
+Full blueprint (module map, decision rules, verdict tree, cost model, plan): [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+
 ```mermaid
 flowchart LR
   P[Packing video] --> SAM
